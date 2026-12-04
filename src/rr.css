@@ -631,3 +631,6 @@ html[data-rr-theme="day"] .home h1 { display: inline-block; color: #f7f0e3; back
 @keyframes scribble { from { clip-path: inset(-12% 100% -12% -2%); } to { clip-path: inset(-12% -2% -12% -2%); } }
 @keyframes scribbleWobble { 0% { transform: rotate(-1.6deg) translateY(2px); opacity: 0.6; } 25% { transform: rotate(0.9deg) translateY(-2px); } 50% { transform: rotate(-0.7deg) translateY(1px); opacity: 1; } 75% { transform: rotate(0.4deg) translateY(-1px); } 100% { transform: rotate(0) translateY(0); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .clap-title, .clap-dir span { animation: none; } }
+/* only the director name is scribbled on; the Filmmaking title stays static */
+.clap-title { animation: none; display: block; clip-path: none; }
+.clap-dir span { animation-delay: 0.6s; }
