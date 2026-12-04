@@ -74,7 +74,7 @@ export const THEATER: { project: string; role: string; production: string }[] = 
 
 export const TRAINING: { what: string; where: string; when: string }[] = [
   { what: "BFA Acting for Film, TV & Theater", where: "Rider University", when: "Expected 2027" },
-  { what: "BFA Film & Television", where: "Rider University", when: "Expected 2027" },
+  { what: "BA Film & Television", where: "Rider University", when: "Expected 2027" },
   { what: "Intro to Acting, Film & Theater", where: "G.W. Carver Center for Arts, Baltimore, MD", when: "2019-2023" },
   { what: "Improvisation classes", where: "Baltimore Improv Group, Baltimore, MD", when: "2017-2019" },
   { what: "Performing workshop", where: "Broadway Collective, Baltimore, MD", when: "2017-2018" },

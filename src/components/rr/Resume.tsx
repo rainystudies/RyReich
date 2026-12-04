@@ -88,7 +88,7 @@ export function FilmResume() {
           </div>
         ))}
         <h3>Education &amp; training</h3>
-        <p className="r-line"><b>Rider University</b> | <i>BFA Film &amp; Television | Expected 2027</i></p>
+        <p className="r-line"><b>Rider University</b> | <i>BA Film &amp; Television | Expected 2027</i></p>
         <p className="r-line"><b>G.W. Carver Center for Arts</b> | <i>Intro to Acting, Film &amp; Theater | Baltimore, MD | 2019-2023</i></p>
         <h3>Technical &amp; professional skills</h3>
         <p className="r-skills"><b>Film/Technical:</b> Camera Operation • Boom Operation • Adobe Premiere Pro • Adobe Photoshop • Video Editing • Post Production • Production Audio • Content Creation • Visual Storytelling</p>
