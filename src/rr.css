@@ -612,3 +612,5 @@ html[data-rr-theme="day"] .cloud-label, html[data-rr-theme="day"] .cloud-label b
 html[data-rr-theme="day"] .sat, html[data-rr-theme="day"] .friend { filter: drop-shadow(0 4px 8px rgba(90, 100, 140, 0.3)); }
 html[data-rr-theme="day"] .friend.twink, html[data-rr-theme="day"] .sat.star, html[data-rr-theme="day"] .star { filter: drop-shadow(0 0 5px rgba(255, 190, 120, 0.8)); }
 html[data-rr-theme="day"] .theme-toggle svg { filter: drop-shadow(0 2px 6px rgba(90, 100, 140, 0.4)); }
+/* day mode: navy highlight behind the home name so it stays readable over the portrait */
+html[data-rr-theme="day"] .home h1 { display: inline-block; color: #f7f0e3; background: #1b2a5e; padding: 0.12em 0.4em 0.1em; border-radius: 10px; text-shadow: none; box-shadow: 0 10px 30px rgba(27, 42, 94, 0.35); }
