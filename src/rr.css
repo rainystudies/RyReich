@@ -625,3 +625,9 @@ html[data-rr-theme="day"] .home h1 { display: inline-block; color: #f7f0e3; back
   93%, 100% { transform: rotate(0); }
 }
 @media (prefers-reduced-motion: reduce) { .stick-top { animation: none; will-change: auto; } }
+/* scribble-on: clapboard title and director name get "written" quickly when the page opens */
+.clap-title, .clap-dir span { display: inline-block; animation: scribble 0.95s steps(16, end) both, scribbleWobble 0.95s ease-in-out both; animation-delay: 0.5s; }
+.clap-dir span { animation-duration: 0.75s, 0.75s; animation-delay: 1.5s; }
+@keyframes scribble { from { clip-path: inset(-12% 100% -12% -2%); } to { clip-path: inset(-12% -2% -12% -2%); } }
+@keyframes scribbleWobble { 0% { transform: rotate(-1.6deg) translateY(2px); opacity: 0.6; } 25% { transform: rotate(0.9deg) translateY(-2px); } 50% { transform: rotate(-0.7deg) translateY(1px); opacity: 1; } 75% { transform: rotate(0.4deg) translateY(-1px); } 100% { transform: rotate(0) translateY(0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .clap-title, .clap-dir span { animation: none; } }
