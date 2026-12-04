@@ -614,3 +614,14 @@ html[data-rr-theme="day"] .friend.twink, html[data-rr-theme="day"] .sat.star, ht
 html[data-rr-theme="day"] .theme-toggle svg { filter: drop-shadow(0 2px 6px rgba(90, 100, 140, 0.4)); }
 /* day mode: navy highlight behind the home name so it stays readable over the portrait */
 html[data-rr-theme="day"] .home h1 { display: inline-block; color: #f7f0e3; background: #1b2a5e; padding: 0.12em 0.4em 0.1em; border-radius: 10px; text-shadow: none; box-shadow: 0 10px 30px rgba(27, 42, 94, 0.35); }
+/* smoother clapper: longer cycle, eased open/close with a soft settle, GPU-friendly */
+.stick-top { will-change: transform; backface-visibility: hidden; animation: clapper 8s infinite; }
+@keyframes clapper {
+  0% { transform: rotate(-24deg); animation-timing-function: cubic-bezier(0.45, 0, 0.2, 1); }
+  10% { transform: rotate(0); animation-timing-function: ease-out; }
+  12% { transform: rotate(-1.5deg); animation-timing-function: ease-in-out; }
+  14%, 58% { transform: rotate(0); animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+  72%, 84% { transform: rotate(-24deg); animation-timing-function: cubic-bezier(0.45, 0, 0.2, 1); }
+  93%, 100% { transform: rotate(0); }
+}
+@media (prefers-reduced-motion: reduce) { .stick-top { animation: none; will-change: auto; } }
